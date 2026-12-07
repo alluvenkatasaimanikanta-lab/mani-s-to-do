@@ -1,0 +1,116 @@
+157 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+158 INFO: Python: 3.15.2
+185 INFO: Platform: Windows-11-10.0.26200-SP0
+185 INFO: Python environment: C:\Users\ALLU MANIKANTA\Desktop\mani's to do\.venv
+186 INFO: wrote build\Momentum.spec
+187 INFO: Removing temporary files and cleaning cache in C:\Users\ALLU MANIKANTA\AppData\Local\pyinstaller
+192 INFO: Module search paths (PYTHONPATH):
+["C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+ 'do\\.venv\\Scripts\\pyinstaller.exe',
+ 'C:\\Users\\ALLU '
+ 'MANIKANTA\\AppData\\Local\\Python\\pythoncore-3.15-64\\python315.zip',
+ 'C:\\Users\\ALLU MANIKANTA\\AppData\\Local\\Python\\pythoncore-3.15-64\\DLLs',
+ 'C:\\Users\\ALLU MANIKANTA\\AppData\\Local\\Python\\pythoncore-3.15-64\\Lib',
+ 'C:\\Users\\ALLU MANIKANTA\\AppData\\Local\\Python\\pythoncore-3.15-64',
+ "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv",
+ "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages",
+ "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do"]
+478 INFO: Appending 'datas' from .spec
+478 INFO: checking Analysis
+478 INFO: Building Analysis because Analysis-00.toc is non existent
+478 INFO: Looking for Python shared library...
+478 INFO: Using Python shared library: C:\Users\ALLU MANIKANTA\AppData\Local\Python\pythoncore-3.15-64\python315.dll
+478 INFO: Running Analysis Analysis-00.toc
+478 INFO: Target bytecode optimization level: 0
+478 INFO: Initializing module dependency graph...
+479 INFO: Initializing module graph hook caches...
+491 INFO: Analyzing modules for base_library.zip ...
+1425 INFO: Processing standard module hook 'hook-encodings.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+2216 INFO: Processing standard module hook 'hook-math.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+4835 INFO: Processing standard module hook 'hook-difflib.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+4850 INFO: Processing standard module hook 'hook-heapq.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+5111 INFO: Processing standard module hook 'hook-pickle.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+7083 INFO: Caching module dependency graph...
+7110 INFO: Analyzing C:\Users\ALLU MANIKANTA\Desktop\mani's to do\run.py
+7123 INFO: Processing standard module hook 'hook-PySide6.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+7321 INFO: Processing standard module hook 'hook-shiboken6.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+7640 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+10846 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+15161 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+34255 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+37952 INFO: Processing standard module hook 'hook-sqlite3.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+38239 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+38838 INFO: Processing standard module hook 'hook-matplotlib.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+39144 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module"
+39145 INFO: SetuptoolsInfo: initializing cached setuptools info...
+39712 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module"
+39829 INFO: Processing standard module hook 'hook-numpy.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+40482 INFO: Processing standard module hook 'hook-platform.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+40518 INFO: Processing standard module hook 'hook-sysconfig.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+40525 INFO: Processing standard module hook 'hook-_ctypes.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+40845 INFO: Processing standard module hook 'hook-webbrowser.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+40875 INFO: Processing standard module hook 'hook-xml.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+41983 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+44378 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+44545 INFO: Processing standard module hook 'hook-PIL.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+44662 INFO: Processing standard module hook 'hook-PIL.Image.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+45019 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+45250 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+46172 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+46296 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+46437 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+47168 INFO: Processing standard module hook 'hook-dateutil.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks"
+47190 INFO: Processing standard module hook 'hook-zoneinfo.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks"
+49080 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module"
+49090 INFO: Processing standard module hook 'hook-matplotlib.backends.backend_qtagg.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+49096 INFO: Processing standard module hook 'hook-matplotlib.backends.qt_compat.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+49096 INFO: hook-matplotlib.backends.qt_compat: selected 'PySide6' as Qt bindings because hook for 'PySide6' has been run before.
+49303 INFO: Processing module hooks (post-graph stage)...
+49314 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+49315 INFO: Matplotlib backend selection method: automatic discovery of used backends
+49655 INFO: Trying determine the default backend as first importable candidate from the list: ['QtAgg', 'Qt5Agg', 'Gtk4Agg', 'Gtk3Agg', 'TkAgg', 'WxAgg']
+50586 INFO: Selected matplotlib backends: ['QtAgg']
+50586 INFO: Extra dists for selected matplotlib backends: []
+50913 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+51043 INFO: Processing standard module hook 'hook-tzdata.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks"
+51462 INFO: Performing binary vs. data reclassification (936 entries)
+51740 INFO: Looking for ctypes DLLs
+51792 INFO: Analyzing run-time hooks ...
+51795 INFO: Including run-time hook 'pyi_rth_inspect.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks"
+51799 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks"
+51800 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path"
+51802 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks"
+51813 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks"
+51815 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks"
+51818 INFO: Including run-time hook 'pyi_rth_pyside6.py' from "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks"
+51849 INFO: Creating base_library.zip...
+51867 INFO: Looking for dynamic libraries
+52886 INFO: Extra DLL search directories (AddDllDirectory): ["C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\shiboken6", "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\numpy.libs"]
+52887 INFO: Extra DLL search directories (PATH): ["C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\.venv\\Lib\\site-packages\\PySide6"]
+53850 INFO: Warnings written to C:\Users\ALLU MANIKANTA\Desktop\mani's to do\build\pyinstaller_new\Momentum\warn-Momentum.txt
+53906 INFO: Graph cross-reference written to C:\Users\ALLU MANIKANTA\Desktop\mani's to do\build\pyinstaller_new\Momentum\xref-Momentum.html
+53953 INFO: checking PYZ
+53953 INFO: Building PYZ because PYZ-00.toc is non existent
+53953 INFO: Building PYZ (ZlibArchive) C:\Users\ALLU MANIKANTA\Desktop\mani's to do\build\pyinstaller_new\Momentum\PYZ-00.pyz
+54432 INFO: Building PYZ (ZlibArchive) C:\Users\ALLU MANIKANTA\Desktop\mani's to do\build\pyinstaller_new\Momentum\PYZ-00.pyz completed successfully.
+54448 INFO: checking PKG
+54448 INFO: Building PKG because PKG-00.toc is non existent
+54448 INFO: Building PKG (CArchive) Momentum.pkg
+54466 INFO: Building PKG (CArchive) Momentum.pkg completed successfully.
+54467 INFO: Bootloader C:\Users\ALLU MANIKANTA\Desktop\mani's to do\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+54467 INFO: checking EXE
+54467 INFO: Building EXE because EXE-00.toc is non existent
+54467 INFO: Building EXE from EXE-00.toc
+54467 INFO: Copying bootloader EXE to C:\Users\ALLU MANIKANTA\Desktop\mani's to do\build\pyinstaller_new\Momentum\Momentum.exe
+54471 INFO: Copying icon to EXE
+54474 INFO: Copying 0 resources to EXE
+54475 INFO: Embedding manifest in EXE
+54477 INFO: Appending PKG archive to EXE
+54483 INFO: Fixing EXE headers
+54561 INFO: Building EXE from EXE-00.toc completed successfully.
+54568 INFO: checking COLLECT
+54568 INFO: Building COLLECT because COLLECT-00.toc is non existent
+54568 INFO: Removing dir C:\Users\ALLU MANIKANTA\Desktop\mani's to do\dist_new\Momentum
+54740 INFO: Building COLLECT COLLECT-00.toc
+55573 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+55594 INFO: Build complete! The results are available in: C:\Users\ALLU MANIKANTA\Desktop\mani's to do\dist_new

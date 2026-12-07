@@ -1,0 +1,71 @@
+("C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+ 'do\\build\\pyinstaller_new\\Momentum\\Momentum.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\build\\pyinstaller_new\\Momentum\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_mplconfig',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_mplconfig.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_pyside6',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to "
+   'do\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pyside6.py',
+   'PYSOURCE'),
+  ('run',
+   "C:\\Users\\ALLU MANIKANTA\\Desktop\\mani's to do\\run.py",
+   'PYSOURCE')],
+ 'python315.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
